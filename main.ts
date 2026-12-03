@@ -1105,7 +1105,7 @@ const DBG = process.env.MAKEFUN_DEBUG === '1';
 
 // Per-instance line-solve budgets (i001..i010): two of 15-25, two of 20-30,
 // two of 40-50, four of 60-70 a side.
-const CAPS = [100000, 100000, 150000, 150000, 300000, 300000, 3000000, 3000000, 3000000, 3000000];
+const CAPS = [100000, 100000, 150000, 150000, 300000, 300000, 500000, 500000, 500000, 500000];
 
 const ids = readdirSync(I).sort();
 for (const id of ids) {
